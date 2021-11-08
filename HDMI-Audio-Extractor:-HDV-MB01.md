@@ -5,6 +5,10 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 <img src="https://avlatency.com/github-wiki/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
 <img src="https://avlatency.com/github-wiki/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
 
+# EDID Switch
+
+This device has an EDID switch that can be moved to three positions. The leftmost position, typically labelled "TV", will pass through supported audio format information from the device that is connected to the HDMI output. The middle and rightmost positions, typically labelled "5 CH" or "bitstream" and "2 CH", will override the supported audio formats of the device that is connected to the HDMI output.
+
 # Use as an HDMI Audio Extractor
 
 It only supports LPCM audio formats and does not support DTS or Dolby encoding.

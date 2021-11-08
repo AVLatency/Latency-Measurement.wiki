@@ -11,6 +11,6 @@ This device has an EDID switch that can be moved to three positions. The leftmos
 
 # Use as an HDMI Audio Extractor
 
-It only supports LPCM audio formats and does not support DTS or Dolby encoding.
+The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats.
 
 When compared to a Marantz receiver, it's relative latency usually varies by about 0.7 ms, up to a maximum of 1.0 ms. This is a high latency consistency, making it a good candidate for use with AV Latency.com software tools.

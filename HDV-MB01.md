@@ -2,8 +2,8 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 * J-Tech Digital JTD18G-H5CH
 * Monoprice Blackbird 24278
 * OREI HDA-912
-<img src="https://avlatency.com/github-wiki/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
-<img src="https://avlatency.com/github-wiki/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
+<img src="images/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
+<img src="images/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
 
 # EDID Switch
 

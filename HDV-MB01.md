@@ -17,7 +17,7 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 
 Tests have been performed to measure how consistent the latency of this device is compared to the latency of a number of HDMI sink devices. Results can be found here:
 
-[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)
+**[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
 
 This test demonstrated that the latency difference between the HDV-MB01 and an HDMI sink device was most consistent when the HDMI sink device was a Marantz NR1711 AVR. (See HDV-MB01/Marantz NR1711 - Pure Direct 7.1/Summary.csv inside of the results zip file.) The latency difference between the two devices was most affected by the sample rate of the audio format.
 

@@ -18,7 +18,7 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 
 ## Consistency of Latency
 
-Tests have been performed to measure how consistent the latency of this device is compared to the latency of a number of HDMI sink devices. Results can be found here:
+Tests have been performed using the [TwoDacConsistencyLogger](https://github.com/AVLatency/Latency-Measurement/wiki/TwoDacConsistencyLogger) to measure how consistent the latency of this device is compared to the latency of a number of HDMI sink devices. Results can be found here:
 
 **[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
 

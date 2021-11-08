@@ -2,6 +2,9 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 * J-Tech Digital JTD18G-H5CH
 * Monoprice Blackbird 24278
 * OREI HDA-912
+
+It can typically be purchased for approximately USD $35.
+
 <img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
 <img src="research/devices/HDV-MB01/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
 

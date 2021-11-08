@@ -2,8 +2,8 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 * J-Tech Digital JTD18G-H5CH
 * Monoprice Blackbird 24278
 * OREI HDA-912
-<img src="images/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
-<img src="images/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
+<img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
+<img src="research/devices/HDV-MB01/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
 
 # EDID Switch
 
@@ -11,6 +11,14 @@ This device has an EDID switch that can be moved to three positions. The leftmos
 
 # Use as an HDMI Audio Extractor
 
-The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats.
+The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats. It is an HDMI 2.0 device.
 
-When compared to a Marantz receiver, it's relative latency usually varies by about 0.7 ms, up to a maximum of 1.0 ms. This is a high latency consistency, making it a good candidate for use with AV Latency.com software tools.
+## Consistency of Latency
+
+Tests have been performed to measure how consistent the latency of this device is compared to the latency of a number of HDMI sink devices. Results can be found here:
+
+[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)
+
+This test demonstrated that the latency difference between the HDV-MB01 and an HDMI sink device was most consistent when the HDMI sink device was a Marantz NR1711 AVR. (See HDV-MB01/Marantz NR1711 - Pure Direct 7.1/Summary.csv inside of the results zip file.) The latency difference between the two devices was most affected by the sample rate of the audio format.
+
+The latency difference typically varied by a maximum of 0.4 ms for a given audio format. In 4 out of 10825 measurements a 1.6 ms variance was recorded. These 4 outliers were in the following two formats: 2ch-44100Hz-16bit-PCM-(NoChMask)_3840x2160-60.000Hz-8-RGB-SDR and 2ch-44100Hz-24bit-PCM-(NoChMask)_3840x2160-60.000Hz-8-RGB-SDR.

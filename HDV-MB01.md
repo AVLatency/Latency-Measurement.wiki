@@ -22,6 +22,6 @@ Tests have been performed to measure how consistent the latency of this device i
 
 **[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
 
-This test demonstrated that the latency difference between the HDV-MB01 and an HDMI sink device was most consistent when the HDMI sink device was a Marantz NR1711 AVR. (See HDV-MB01/Marantz NR1711 - Pure Direct 7.1/Summary.csv inside of the results zip file.) The latency difference between the two devices was most affected by the sample rate of the audio format.
+This test demonstrated that the latency difference between the HDV-MB01 and an HDMI sink device was most consistent when the HDMI sink device was a Marantz NR1711 AVR. (See HDV-MB01/Marantz NR1711 - Pure Direct 7.1/Summary.csv inside of the results zip file.) The latency difference between the two devices was most affected by the sample rate of the audio format and was not notably affected by video format.
 
 The latency difference typically varied by a maximum of 0.4 ms for a given audio format. In 4 out of 10825 measurements a 1.6 ms variance was recorded. These 4 outliers were in the following two formats: 2ch-44100Hz-16bit-PCM-(NoChMask)_3840x2160-60.000Hz-8-RGB-SDR and 2ch-44100Hz-24bit-PCM-(NoChMask)_3840x2160-60.000Hz-8-RGB-SDR.

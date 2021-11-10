@@ -4,6 +4,10 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 <img src="images/TwoDacConsistencyLogger.png" alt="Screenshot of the TwoDacConsistencyLogger" />
 
+# Example Results
+
+An example of the results files, excluding the .wav recordings, can be found in the [HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip).
+
 # Using the Tool
 
 > This tool was designed exclusively for my own personal use and is therefore not designed to be intuitive and easy to use. If you'd like to use this, please [let me know](https://github.com/AVLatency/Latency-Measurement/issues) and I can write up some better documentation for it.
@@ -15,8 +19,6 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 * Start the test and review the .wav files found in the Results folder to see what audio was recorded and verify that the wiring setup is correct.
 
 # Result Files
-
-An example of the results files, excluding the .wav recordings, can be found in the [HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip).
 
 The most important file in these results is the **Summary.csv** file, which lists the minimum and maximum offsets between the two recorded channels, as well as the maximum variance discovered in the tests. All measurements are reported in milliseconds.
 

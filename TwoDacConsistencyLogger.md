@@ -6,7 +6,7 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 # Using the Tool
 
-_This tool was designed exclusively for my own personal use and is therefore not designed to be intuitive and easy to use. If you'd like to use this, please [let me know](https://github.com/AVLatency/Latency-Measurement/issues) and I can write up some better documentation for it._
+> This tool was designed exclusively for my own personal use and is therefore not designed to be intuitive and easy to use. If you'd like to use this, please [let me know](https://github.com/AVLatency/Latency-Measurement/issues) and I can write up some better documentation for it.
 
 * This tool will use the default/current Windows audio input and output device.
 * Output volume does not matter, but audio input volume should be adjusted through Windows audio settings.

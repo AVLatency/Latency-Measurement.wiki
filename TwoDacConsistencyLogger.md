@@ -18,7 +18,7 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 An example of the results files, excluding the .wav recordings, can be found in the [HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip).
 
-The most important file in these results is the **Summary.csv** file, which lists the minimum and maximum offsets between the two recorded channels, as well as the maximum variance discovered in the tests.
+The most important file in these results is the **Summary.csv** file, which lists the minimum and maximum offsets between the two recorded channels, as well as the maximum variance discovered in the tests. All measurements are reported in milliseconds.
 
 ## Signal Formats
 

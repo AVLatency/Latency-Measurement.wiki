@@ -10,6 +10,8 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 (Note: excludes .wav recording files)
 
+<img src="images/TwoDacConsistencyLogger-Recording.png" alt="Recording produced by the TwoDacConsistencyLogger" />
+
 # Result Files
 
 The most important file in these results is the **Summary.csv** file, which lists the minimum and maximum offsets between the two recorded channels, as well as the maximum variance discovered in the tests. All measurements are reported in milliseconds.

@@ -1,4 +1,4 @@
-The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI audio extractor that makes use of the [GSCoolink GSV2002](http://www.gscoolink.com/en/h-nd-27.html). It is sold under different names such as the following:
+The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI audio extractor and re-embedder that makes use of the [GSCoolink GSV2002](http://www.gscoolink.com/en/h-nd-27.html). It is sold under different names such as the following:
 * J-Tech Digital JTD18G-H5CH
 * Monoprice Blackbird 24278
 * OREI HDA-912
@@ -12,13 +12,21 @@ It can typically be purchased for approximately USD $35.
 
 This device has an EDID switch that can be moved to three positions. The leftmost position, typically labelled "TV", will pass through supported audio format information from the device that is connected to the HDMI output. The middle and rightmost positions, typically labelled "5 CH" or "bitstream" and "2 CH", will override the supported audio formats of the device that is connected to the HDMI output.
 
+# Video Latency
+
+With three HDV-MB01 devices daisy-chained, no measurable increase of video latency can be detected with the [Leo Bodnar 4K HDMI Video Signal Lag Tester](http://www.leobodnar.com/shop/index.php?main_page=product_info&products_id=317).
+
 # Use as an HDMI Audio Extractor
 
 The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats. It is an HDMI 2.0 device.
 
-## Consistency of Latency
+## Audio Latency
 
-Tests have been performed using the [TwoDacConsistencyLogger](https://github.com/AVLatency/Latency-Measurement/wiki/TwoDacConsistencyLogger) to measure how consistent the latency of this device is compared to the latency of a number of HDMI sink devices. Results can be found here:
+The analog, S/PDIF, and HDMI audio outputs are delayed by 1 to 20 milliseconds, depending on the audio format. This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream.
+
+## Consistency of Latency Between Audio Outputs
+
+Tests have been performed using the [TwoDacConsistencyLogger](https://github.com/AVLatency/Latency-Measurement/wiki/TwoDacConsistencyLogger) to measure how consistent the analog audio latency of this device is compared to the latency of a number of HDMI sink devices that receive the HDV-MB01 HDMI audio as their input. Results can be found here:
 
 **[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
 

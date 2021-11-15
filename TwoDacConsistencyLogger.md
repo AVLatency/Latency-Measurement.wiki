@@ -3,3 +3,42 @@ The TwoDacConsistencyLogger tool is a software tool that compares the difference
 The latest release can be found on the [Releases](https://github.com/AVLatency/Latency-Measurement/releases) page.
 
 <img src="images/TwoDacConsistencyLogger.png" alt="Screenshot of the TwoDacConsistencyLogger" />
+
+# Example Results
+
+**[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
+
+(Note: excludes .wav recording files)
+
+# Result Files
+
+The most important file in these results is the **Summary.csv** file, which lists the minimum and maximum offsets between the two recorded channels, as well as the maximum variance discovered in the tests. All measurements are reported in milliseconds.
+
+## Signal Formats
+
+Each possible audio format is recorded in a separate folder that looks something like this:
+
+> 6ch-48000Hz-16bit-PCM-0x3F_1280x720-23.976Hz-8-RGB-SDR
+
+* 6ch: Number of audio channels
+* 48000Hz: Audio sample rate
+* 16-bit: Audio bit depth
+* PCM: Audio format
+* 0x3F: The [KSAUDIO_CHANNEL_CONFIG](https://docs.microsoft.com/en-us/windows-hardware/drivers/ddi/ksmedia/ns-ksmedia-ksaudio_channel_config) channel mask, which describes the speaker configuration
+* 1280x720: Video resolution
+* 23.976Hz: Video refresh rate
+* 8: Video bit depth
+* RGB: Video format
+* SDR: Video dynamic range
+
+The video information must be entered manually by the user, but all audio information is automatically generated based on what formats your audio endpoint is capable of.
+
+# Using the Tool
+
+> This tool was designed exclusively for my own personal use and is therefore not designed to be intuitive and easy to use. If you'd like to use this, please [let me know](https://github.com/AVLatency/Latency-Measurement/issues) and I can write up some better documentation for it.
+
+* This tool will use the default/current Windows audio input and output device.
+* Output volume does not matter, but audio input volume should be adjusted through Windows audio settings.
+* Wire the left channel of the input to the "Extractor" analog output.
+* Wire the right channel of the input to the "DAC" analog output (this can be a dynamic microphone or a direct line connection).
+* Start the test and review the .wav files found in the Results folder to see what audio was recorded and verify that the wiring setup is correct.

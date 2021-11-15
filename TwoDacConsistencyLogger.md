@@ -6,9 +6,9 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 # Example Results
 
-**[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)**
+**[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)** (excludes .wav recording files)
 
-(Note: excludes .wav recording files)
+## Example .wav Recording File
 
 <img src="images/TwoDacConsistencyLogger-Recording.png" alt="Recording produced by the TwoDacConsistencyLogger" />
 

@@ -2,7 +2,7 @@ The "Audio Driver Check" tool outputs audio test patterns using the same method 
 
 To accurately measure audio latency, is critically important that your audio driver correctly switches the output signal format. This tool can be used to verify your audio driver's behavior.
 
-The latest release can be found in the "AV Latency.com Tools" release on the [Releases](https://github.com/AVLatency/Latency-Measurement/releases) page.
+The latest release can be downloaded as a part of the "AV Latency.com Toolkit" found on the [Releases](https://github.com/AVLatency/Latency-Measurement/releases) page.
 
 <img src="images/Audio-Driver-Check.png" alt="Screenshot of the Audio Driver Check tool" />
 

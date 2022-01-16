@@ -22,7 +22,7 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 
 ## Audio Latency
 
-The analog, S/PDIF, and HDMI audio outputs are delayed by 1 to 20 milliseconds, depending on the audio format. This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream.
+The analog, S/PDIF, and HDMI audio outputs appear to be delayed by 1 to 20 milliseconds, depending on the audio format, but more thorough analysis is needed. This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream.
 
 ## Consistency of Latency Between Audio Outputs
 

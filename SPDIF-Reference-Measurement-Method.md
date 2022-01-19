@@ -27,7 +27,7 @@ When viewing a 16-bit 192 kHz S/PDIF signal, the effectiveness of this approach 
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png" alt="HDV-MB01 S/PDIF 192 kHz zoomed-out" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png)
 
-There is one part of the audio test signal that contains one high followed by one low sample, at the same rate being measured. This highlights the S/PDIF audio block where these two audio samples live very clearly. We use the approximate center of this data as the digital marker:
+There is one part of the audio test signal that contains one high sample directly followed by one low sample, padded by silence. This highlights the S/PDIF audio block where these two audio samples exist very clearly. We use the approximate center of this data as the digital marker:
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png" alt="HDV-MB01 S/PDIF 192 kHz digtal marker" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png)
 
@@ -35,4 +35,4 @@ Finally, a second marker can be placed in the middle point of the two samples. Y
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_offset.png" alt="HDV-MB01 S/PDIF 192 kHz offset" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_offset.png)
 
-In this recording of a [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01), the offset between analog and S/PDIF audio output was measured as only 26.93 microseconds, or 0.03 milliseconds, with the S/PDIF output leading the analog output. It is possible to be even more precise with these measurements by understanding the data inside the S/PDIF audio blocks, but it is clear that the additional accuracy of this visual analysis has less than 0.1 milliseconds of error.
+In this recording of a [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01), the offset between analog and S/PDIF audio output was measured as only 37.132 microseconds, or 0.04 milliseconds, with the S/PDIF output leading the analog output. It is possible to be even more precise with these measurements by understanding the data inside the S/PDIF audio blocks, but it is clear that the additional accuracy of this visual analysis has less than 0.1 milliseconds of error.

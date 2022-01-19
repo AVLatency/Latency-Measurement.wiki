@@ -19,7 +19,7 @@ And zoomed in...
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png" alt="HDV-MB01 S/PDIF 48 kHz zoomed in" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png)
 
-Of course, with the right protocol analyzer, it is possible to decode the audio packets and determine when the audio begins to be sent via S/PDIF. But for this measurement a simpler approach was used: By reducing the Saleae analog sample rate, which acts as a type of bandwidth filter, it became easy to see changes in the digital signal which clearly match the audio signal that they represent:
+Of course, with the right protocol analyzer, it is possible to decode the audio blocks and determine when the audio begins to be sent via S/PDIF. But for this measurement a simpler approach was used: By reducing the Saleae analog sample rate, which acts as a type of bandwidth filter, it became easy to see changes in the digital signal which clearly match the audio signal that they represent:
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png" alt="HDV-MB01 S/PDIF 48 kHz with reduced sample rate" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png)
 
@@ -27,7 +27,7 @@ When viewing a 16-bit 192 kHz S/PDIF signal, the effectiveness of this approach 
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png" alt="HDV-MB01 S/PDIF 192 kHz zoomed-out" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png)
 
-After determining approximately where audio packets begin to be sent via S/PDIF using the above zoom level, the recording can be zoomed in to determine the exact audio packet that first contains audio data for a section of audio samples:
+After determining approximately where audio blocks begin to be sent via S/PDIF using the above zoom level, the recording can be zoomed in to determine the exact audio blocks that first contains audio data for a section of audio samples:
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png" alt="HDV-MB01 S/PDIF 192 kHz digtal marker" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png)
 

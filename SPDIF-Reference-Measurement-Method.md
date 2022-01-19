@@ -11,15 +11,17 @@ The [EAPLRAA4 Fiber Optic Receiver](https://everlightamericas.com/index.php?cont
 # Process for Measuring Audio Offset
 A Saleae Logic Pro 8 was used to measure the audio time offset between analog and S/PDIF audio signals.
 
+When recording at a high bandwidth, it was not easy to visually see the audio signal represented in the digital S/PDIF signal. Here is an example of a 16-bit 48 kHz S/PDIF signal alongside the analog audio recording:
+
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-out.png" alt="HDV-MB01 S/PDIF 48 kHz zoomed out" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-out.png)
 
-When recording at a high bandwidth, it was not easy to visually see the audio signal represented in the digital S/PDIF signal. Here is an example of a 16-bit 48 kHz S/PDIF signal alongside the analog audio recording:
+And zoomed in...
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png" alt="HDV-MB01 S/PDIF 48 kHz zoomed in" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png)
 
 Of course, with the right protocol analyzer, it is possible to decode the audio packets and determine when the audio begins to be sent via S/PDIF. But for this measurement a simpler approach was used: By reducing the Saleae analog sample rate, which acts as a type of bandwidth filter, it became easy to see changes in the digital signal which clearly match the audio signal that they represent:
 
-[<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png" alt="HDV-MB01 S/PDIF 48 kHz with reduced sample rate" height="800" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png)
+[<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png" alt="HDV-MB01 S/PDIF 48 kHz with reduced sample rate" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_reduced-sample-rate.png)
 
 When viewing a 16-bit 192 kHz S/PDIF signal, the effectiveness of this approach became even more clear:
 

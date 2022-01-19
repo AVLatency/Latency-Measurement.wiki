@@ -15,7 +15,7 @@ A Saleae Logic Pro 8 was used to measure the audio time offset between analog an
 
 When recording at a high bandwidth, it was not easy to visually see the audio signal represented in the digital S/PDIF signal. Here is an example of a 16-bit 48 kHz S/PDIF signal alongside the analog audio recording:
 
-<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png" alt="HDV-MB01 S/PDIF 48 kHz zoomed in" />
+[<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png" alt="HDV-MB01 S/PDIF 48 kHz zoomed in" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-48kHz_zoomed-in.png)
 
 Of course, with the right protocol analyzer, it is possible to decode the audio packets and determine when the audio begins to be sent via S/PDIF. But for this measurement a simpler approach was used: By reducing the Saleae analog sample rate, which acts as a type of bandwidth filter, it became easy to see changes in the digital signal which clearly match the audio signal that they represent:
 

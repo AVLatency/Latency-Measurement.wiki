@@ -1,7 +1,7 @@
 # Preamble
-The AV Latency.com software tools are built on the idea of using a piece of electronics hardware that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio ouptut. After this time offset is measured this electronics hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device).
+The AV Latency.com software tools are built on the idea of using a piece of electronics hardware that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio ouptut. After this time offset is measured, this hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device).
 
-This page describes the process used to measure this time offset between analog and S/PDIF digital audio outputs.
+This page describes the process used to accurately measure this time offset between analog and S/PDIF digital audio outputs.
 
 # Converting Optical to Voltage
 The [EAPLRAA4 Fiber Optic Receiver](https://everlightamericas.com/index.php?controller=attachment&id_attachment=788) was used to convert the optical signal into a voltage signal. This receiver makes the conversion a delay of only 120 nanoseconds in a worst case.

@@ -4,7 +4,7 @@ The AV Latency.com software tools are built on the idea of using a piece of elec
 This page describes the process used to accurately measure this time offset between analog and S/PDIF digital audio outputs.
 
 # Converting Optical to Voltage
-The [EAPLRAA4 Fiber Optic Receiver](https://everlightamericas.com/index.php?controller=attachment&id_attachment=788) was used to convert the optical signal into a voltage signal. This receiver makes the conversion a delay of only 120 nanoseconds in a worst case.
+The [EAPLRAA4 Fiber Optic Receiver](https://everlightamericas.com/index.php?controller=attachment&id_attachment=788) was used to convert the optical signal into a voltage signal. This receiver performs the conversion to voltage with a delay of only 120 nanoseconds in a worst case.
 
 <img src="images/SPDIF-Measurement/EAPLRAA4-circuit.jpg" alt="EAPLRAA4 Fiber Optic Receiver with in a simple circuit" />
 

@@ -1,4 +1,4 @@
-The "Audio Driver Check" tool outputs audio test patterns using the same method as other AV Latency.com tools.
+The "Audio Generator and Driver Check" tool outputs audio test patterns using the same method as other AV Latency.com tools.
 
 To accurately measure audio latency, is critically important that your audio driver correctly switches the output signal format. This tool can be used to verify your audio driver's behavior.
 

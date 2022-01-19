@@ -27,7 +27,7 @@ When viewing a 16-bit 192 kHz S/PDIF signal, the effectiveness of this approach 
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png" alt="HDV-MB01 S/PDIF 192 kHz zoomed-out" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png)
 
-After determining approximately where audio blocks begin to be sent via S/PDIF using the above zoom level, the recording can be zoomed in to determine the exact audio blocks that first contains audio data for a section of audio samples:
+After determining approximately where audio blocks begin to be sent via S/PDIF using the above zoom level, the recording can be zoomed in to determine the exact audio blocks that first contain audio data for a section of audio samples:
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png" alt="HDV-MB01 S/PDIF 192 kHz digtal marker" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png)
 

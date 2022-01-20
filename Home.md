@@ -1,8 +1,8 @@
 # Research
 ## Audio Devices
 * [HDV MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01)
-## Reference Measurement Methods
-* [S/PDIF Reference Measurement Method](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurement-Method)
+## Reference Measurements
+* [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements)
 
 # AV Latency.com Toolkit
 * [Audio Generator and Driver Check](https://github.com/AVLatency/Latency-Measurement/wiki/Audio-Generator-and-Driver-Check)

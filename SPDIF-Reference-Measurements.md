@@ -4,8 +4,68 @@ The AV Latency.com software tools are built on the idea of using a piece of elec
 This page lists measurement results and describes the process used to accurately measure this time offset between analog and S/PDIF digital audio outputs.
 
 # Measurement Results
-
-[TODO: Table]
+## Analog vs. S/PDIF Output Offsets
+Positive value means S/PDIF leads analog, negative value means analog leads S/PDIF.
+<table>
+<thead>
+  <tr>
+    <th>Format</th>
+    <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01">HDV-MB01</a></th>
+    <th><a href="https://www.bravotouring.com/~yano/diary/it/20190614_hdmi_arc.htm">AYSA11</a></th>
+    <th><a href="https://www.amazon.com/LiNKFOR-Coaxial-Headphone-Converter-Optical/dp/B07SR7BYD6/ref=sr_1_3?crid=1RGI0CJPEWW9S&keywords=LiNKFOR%2BUSB%2BDAC%2BAudio%2BConverter&qid=1642687649&sprefix=linkfor%2Busb%2Bdac%2Baudio%2Bconverter%2Caps%2C156&sr=8-3&th=1">LiNKFOR USB DAC</a></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>2ch-44.1kHz-16bit</td>
+    <td>0.2 ms</td>
+    <td>0.1 ms</td>
+    <td>0.0 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-44.1kHz-24bit</td>
+    <td>0.2 ms</td>
+    <td>0.1 ms</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>2ch-48kHz-16bit</td>
+    <td>0.2 ms</td>
+    <td>0.1 ms</td>
+    <td>0.0 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-48kHz-24bit</td>
+    <td>0.2 ms</td>
+    <td>0.1 ms</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>2ch-96kHz-16bit</td>
+    <td>0.1 ms</td>
+    <td>0.0 ms</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>2ch-96kHz-24bit</td>
+    <td>0.1 ms</td>
+    <td>0.0 ms</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>2ch-192kHz-16bit</td>
+    <td>0.0 ms</td>
+    <td>0.0 ms</td>
+    <td>N/A</td>
+  </tr>
+  <tr>
+    <td>2ch-192kHz-24bit</td>
+    <td>0.0 ms</td>
+    <td>0.0 ms</td>
+    <td>N/A</td>
+  </tr>
+</tbody>
+</table>
 
 # Measurement Process
 ## Converting Optical to Electrical
@@ -32,7 +92,7 @@ When viewing a 16-bit 192 kHz S/PDIF signal, the effectiveness of this approach 
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png" alt="HDV-MB01 S/PDIF 192 kHz zoomed-out" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_zoomed-out.png)
 
-There is one part of the audio test signal that contains one high sample directly followed by one low sample, padded by silence. This highlights the S/PDIF audio block where these two audio samples exist very clearly. We use the approximate center of this data as the digital marker:
+There is one part of the audio test signal that contains one high sample directly followed by one low sample, padded by silence. This highlights the S/PDIF audio block where these two audio samples exist very clearly. The approximate center of this data is used as the digital marker:
 
 [<img src="images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png" alt="HDV-MB01 S/PDIF 192 kHz digtal marker" />](images/SPDIF-Measurement/HDV-MB01_SPDIF-192kHz_digital-marker.png)
 

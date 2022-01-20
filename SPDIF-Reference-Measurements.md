@@ -5,7 +5,7 @@ This page lists measurement results and describes the process used to accurately
 
 # Measurement Results
 ## Analog vs. S/PDIF Output Offsets
-Positive value means S/PDIF leads analog, negative value means analog leads S/PDIF.
+Positive value means that analog leads S/PDIF, negative value means S/PDIF leads analog.
 <table>
 <thead>
   <tr>
@@ -18,37 +18,37 @@ Positive value means S/PDIF leads analog, negative value means analog leads S/PD
 <tbody>
   <tr>
     <td>2ch-44.1kHz-16bit</td>
-    <td>0.2 ms</td>
-    <td>0.1 ms</td>
+    <td>−0.2 ms</td>
+    <td>−0.1 ms</td>
     <td>0.0 ms</td>
   </tr>
   <tr>
     <td>2ch-44.1kHz-24bit</td>
-    <td>0.2 ms</td>
-    <td>0.1 ms</td>
+    <td>−0.2 ms</td>
+    <td>−0.1 ms</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>2ch-48kHz-16bit</td>
-    <td>0.2 ms</td>
-    <td>0.1 ms</td>
+    <td>−0.2 ms</td>
+    <td>−0.1 ms</td>
     <td>0.0 ms</td>
   </tr>
   <tr>
     <td>2ch-48kHz-24bit</td>
-    <td>0.2 ms</td>
-    <td>0.1 ms</td>
+    <td>−0.2 ms</td>
+    <td>−0.1 ms</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>2ch-96kHz-16bit</td>
-    <td>0.1 ms</td>
+    <td>−0.1 ms</td>
     <td>0.0 ms</td>
     <td>N/A</td>
   </tr>
   <tr>
     <td>2ch-96kHz-24bit</td>
-    <td>0.1 ms</td>
+    <td>−0.1 ms</td>
     <td>0.0 ms</td>
     <td>N/A</td>
   </tr>

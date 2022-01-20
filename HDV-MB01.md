@@ -5,7 +5,7 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 
 It can typically be purchased for approximately USD $35.
 
-<img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" />
+<img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" width="600" />
 <img src="research/devices/HDV-MB01/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" width="200" />
 
 # EDID Switch

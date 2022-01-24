@@ -24,3 +24,6 @@ To measure this, the ZONE-2 would be connected between the ARC/eARC output of th
 This latency is the audio latency introduced by the ARC/eARC signal being turned into final sound presentation by a soundbar or AVR.
 
 To measure this, the ZONE-2 would be connected between the ARC/eARC output of the TV and the ARC/eARC input of the soundbar/AVR. The offset between analog audio of the ZONE-2 and the sound output of the soundbar/AVR would be used to calculate the HDMI ARC/eARC receiver latency.
+
+# Alternative HDMI ARC and eARC Support
+It is possible to measure ARC and eARC support without using the Thenaudio ZONE-2, but instead by using some other ARC/eARC audio device that does not have ARC/eARC passthrough. In this case, the software must be designed differently than existing AV Latency.com Toolkit apps. The usability of this new software method would be more problematic than with other methods.

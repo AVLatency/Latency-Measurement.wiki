@@ -1,3 +1,5 @@
+The following list of features may be added to the AV Latency.com toolkit at some point in the future. These require time to develop and time to trial and error with new hardware. Please [let me know](https://avlatency.com/contact/) if you are interested in any of the following so I can dedicate time and effort into making them happen.
+
 # HDMI FRL Support
 [FRL](https://www.murideo.com/frl-data-rate-chart.html) is a new transport mode introduced in HDMI 2.1 that allows for bitrates higher than 18 Gbps and other new features. HDMI Audio Devices that are currently compatible with the AV Latency.com Toolkit only support the older TMDS transport mode.
 

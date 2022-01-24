@@ -1,5 +1,6 @@
 # AV Latency.com Toolkit
 * [Audio Generator and Driver Check](https://github.com/AVLatency/Latency-Measurement/wiki/Audio-Generator-and-Driver-Check)
+* [Future Features for the AV Latency.com Toolkit](https://github.com/AVLatency/Latency-Measurement/wiki/Future-Features-for-the-AV-Latency.com-Toolkit)
 
 # Research
 ## Audio Devices

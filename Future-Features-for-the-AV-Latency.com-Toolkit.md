@@ -17,21 +17,16 @@ It is possible that some S/PDIF audio devices are capable of outputting analog a
 The [HDFury 8K VRROOM](https://hdfury.com/product/8k-vrroom-40gbps/) would not be useful for measuring S/PDIF audio latency because of the combined S/PDIF and analog audio output; measuring S/PDIF audio latency requires output via both S/PDIF and analog at the same time.
 
 # HDMI ARC and eARC Support
-HDMI ARC and eARC audio latency could be measured by using a [Thenaudio ZONE-2 eARC Audio Processor](https://www.thenaudio.com/product/zone-2-earc-audio-processor/) as a reference device.
 
-[//]: # "Unfortunately, initial tests revealed that this device is not entirely reliable as an ARC-to-analog device or as an ARC passthrough device, both of which are important capabilities that must be have high compatibility with TVs and soundbars/AVRs. Future firmware updates may improve compatibility issues with this device."
-
-[//]: # "If the Thenaudio ZONE-2 was improved to have higher compatibility, "
-ARC and eARC audio latency could be measured in two ways:
 ## 1) ARC/eARC Transmitter Latency
-This latency is the audio latency introduced by the ARC/eARC signal being transmitted by a device such as a TV.
+This latency is the audio latency introduced by the ARC/eARC transmitter, such as a TV.
 
-To measure this, the ZONE-2 would be connected between the ARC/eARC output of the TV and the ARC/eARC input of the soundbar/AVR. An HDMI audio extractor, like the [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01), would be placed between the source computer and the TV. The offset between analog audio of the ZONE-2 and the HDMI audio extractor would be used to calculate the HDMI ARC/eARC transmitter latency.
+To measure this an ARC/eARC DAC such as [this one](https://www.amazon.com/CAMWAY-Digital-Converter-Extractor-Channel/dp/B088JX61XF/ref=sr_1_1?crid=41H9FR7WNV5I&keywords=CAMWAY+Digital+to+Analog+Audio+Converter%2CHDMI+ARC&qid=1643646542&sprefix=camway+digital+to+analog+audio+converter%2Chdmi+arc+%2Caps%2C137&sr=8-1) would be connected to the ARC/eARC output of the TV. An HDMI audio extractor, like the [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01), would be placed between the source computer and the TV. The offset between analog audio of the ARC/eARC DAC and the HDMI audio extractor would be used to calculate the HDMI ARC/eARC transmitter latency.
 
 ## 2) ARC/eARC Receiver Latency
+
 This latency is the audio latency introduced by the ARC/eARC signal being turned into final sound presentation by a soundbar or AVR.
 
-To measure this, the ZONE-2 would be connected between the ARC/eARC output of the TV and the ARC/eARC input of the soundbar/AVR. The offset between analog audio of the ZONE-2 and the sound output of the soundbar/AVR would be used to calculate the HDMI ARC/eARC receiver latency.
+This audio latency could be measured and calculated by using a [Thenaudio ZONE-2 eARC Audio Processor](https://www.thenaudio.com/product/zone-2-earc-audio-processor/) as a reference device that would pass the ARC/eARC signal onto the DUT. This would enable measuring and calculating audio latency similar to the method used for HDMI audio latency.
 
-# Alternative HDMI ARC and eARC Support
-It is possible to measure ARC and eARC without using the Thenaudio ZONE-2, but instead by using some other ARC/eARC audio device as a reference. In this case, the software must be designed differently than existing AV Latency.com Toolkit apps. The usability of this new software method would be more problematic than with other methods. Measuring ARC/eARC transmitter latency would remain similar to the previously described method, but measurement of ARC/eARC receiver latency would require per-user calibration of the software based on the results of the ARC/eARC transmitter latency test. For this ARC/eARC receiver latency, the offset between an HDMI audio extractor and the final soundbar/AVR would be used, subtracting the ARC/eARC transmitter latency to calculate the receiver latency.
+Alternatively, the ARC/eARC Transmitter latency measurement and HDMI audio latency measurement could be used to manually calculate the ARC/eARC receiver latency.

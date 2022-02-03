@@ -30,3 +30,6 @@ An HDMI Audio Extractor that passes through encoded audio, but also decodes audi
 It is possible that some S/PDIF audio devices are capable of outputting analog audio and multichannel-encoded S/PDIF audio at the same time with a constant offset between both. And example may be the [AVPro Edge AC-MX-42x 4x2](https://www.avproedge.com/ac-mx-42x.html) or the [WolfPack HDTVHDMX0016M1](https://www.hdtvsupply.com/8k-4x2-hdmi-matrix-switcher.html).
 
 The [HDFury 8K VRROOM](https://hdfury.com/product/8k-vrroom-40gbps/) would not be useful for measuring S/PDIF audio latency because of the combined S/PDIF and analog audio output; measuring S/PDIF audio latency requires output via both S/PDIF and analog at the same time.
+
+# HDMI to S/PDIF Transmit Latency
+This latency is the audio latency introduced by the S/PDIF transmitter when provided an HDMI audio signal, such as the S/PDIF output on a TV.

@@ -5,8 +5,8 @@ The [HDV-MB01](http://www.hdcvt.com/index.php/product/des?id=176) is an HDMI aud
 
 It can typically be purchased for approximately USD $35.
 
-<img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" height="800" />
-<img src="research/devices/HDV-MB01/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" height="200" />
+[<img src="research/devices/HDV-MB01/HDV-MB01.jpg" alt="HDV-MB01 rebrand comparison" width="600" />](research/devices/HDV-MB01/HDV-MB01.jpg)
+[<img src="research/devices/HDV-MB01/HDV-MB01_chip.jpg" alt="HDV-MB01 GSCoolink GSV2002 chip" width="200" />](research/devices/HDV-MB01/HDV-MB01_chip.jpg)
 
 # EDID Switch
 
@@ -18,13 +18,19 @@ With three HDV-MB01 devices daisy-chained, no measurable increase of video laten
 
 # Use as an HDMI Audio Extractor
 
-The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats. It is an HDMI 2.0 device.
+The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby formats.
+- 18 Gbps TMDS HDMI 2.0 device
+- Supports 16 and 24 bit audio output up to 192 kHz
+- Supports only 2 channel output via analog or S/PDIF output
+- Supports up to at least 7.1 channel HDMI audio output
 
-## Audio Latency
+## Output offsets
 
-The analog, S/PDIF, and HDMI audio outputs appear to be delayed by 1 to 20 milliseconds, depending on the audio format, but more thorough analysis is needed. This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream.
+This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream, which results in a lower time offset between analog, S/PDIF, and HDMI audio outputs.
 
-## Consistency of Latency Between Audio Outputs
+S/PDIF vs analog output offset measurements can be found on the [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) page of this wiki and are also embedded in the S/PDIF Latency Measurement tool in the AV Latency.com toolkit.
+
+## Consistency of Offset Between Audio Outputs
 
 Tests have been performed using the [TwoDacConsistencyLogger](https://github.com/AVLatency/Latency-Measurement/wiki/TwoDacConsistencyLogger) to measure how consistent the analog audio latency of this device is compared to the latency of a number of HDMI sink devices that receive the HDV-MB01 HDMI audio as their input. Results can be found here:
 

@@ -4,7 +4,7 @@ The AV Latency.com software tools are built on the idea of using a piece of elec
 For either of these scenarios, the exact offset between an analog signal and a digital signal must be measured. This page describes the process used to accurately measure this time offset between analog and S/PDIF signals.
 
 # Measurement Results
-## Analog vs. S/PDIF Output Offsets
+## Offset Between Analog and S/PDIF Outputs
 Positive value means that analog leads S/PDIF, negative value means S/PDIF leads analog.
 <table>
 <thead>
@@ -67,12 +67,12 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
 </tbody>
 </table>
 
-## S/PDIF to Analog Audio Latency
+## S/PDIF Input to Analog Output Audio Latency
 <table>
 <thead>
   <tr>
     <th>Format</th>
-    <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD">CV121AD</a></th>
+    <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD">CV121AD</a> Coax Input</th>
   </tr>
 </thead>
 <tbody>

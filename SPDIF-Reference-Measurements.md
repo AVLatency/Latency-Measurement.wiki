@@ -67,6 +67,51 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
 </tbody>
 </table>
 
+## S/PDIF to Analog Audio Latency
+<table>
+<thead>
+  <tr>
+    <th>Format</th>
+    <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD">CV121AD</a></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>2ch-44.1kHz-16bit</td>
+    <td>0.128 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-44.1kHz-24bit</td>
+    <td>0.128 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-48kHz-16bit </td>
+    <td>0.118 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-48kHz-24bit </td>
+    <td>0.117 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-96kHz-16bit </td>
+    <td>0.059 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-96kHz-24bit </td>
+    <td>0.059 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-192kHz-16bit </td>
+    <td>0.023 ms</td>
+  </tr>
+  <tr>
+    <td>2ch-192kHz-24bit </td>
+    <td>0.024 ms</td>
+  </tr>
+</tbody>
+</table>
+
+
 # Measurement Process
 ## Converting Optical to Electrical
 The [EAPLRAA4 Fiber Optic Receiver](https://everlightamericas.com/index.php?controller=attachment&id_attachment=788) was used to convert the optical signal into an electrical signal. This receiver performs the conversion to voltage with a delay of only 120 nanoseconds in a worst case.
@@ -88,7 +133,7 @@ Here's a zoomed-in view of the first two-sample tick where we can see the digita
 
 [<img src="images/SPDIF-Measurement/bandwidth-filtering-zoomed-in.png" alt="6.25 MS/s bandwidth filtering, zoomed in" />](images/SPDIF-Measurement/bandwidth-filtering-zoomed-in.png)
 
-With the four sample pattern, it's easy to see the pattern emerge.
+With the four sample pattern, it's easy to see the digital pattern emerge.
 
 [<img src="images/SPDIF-Measurement/SPDIF-Samples.png" alt="6.25 MS/s bandwidth filtering, zoomed in" />](images/SPDIF-Measurement/SPDIF-Samples.png)
 
@@ -98,7 +143,7 @@ At the time that the first pair of left and right samples has been completely tr
 
 [<img src="images/SPDIF-Measurement/latency-of-all-samples.png" alt="Latency of the first three pairs of samples" />](images/SPDIF-Measurement/latency-of-all-samples.png)
 
-The last of these three pairs of samples is best for measuring latency because the DAC has had some time for its analog signal to settle into the high frequency.\
+The last of these three pairs of samples is best for measuring latency because the DAC has had some time for its analog signal to settle into the high frequency.
 
 [<img src="images/SPDIF-Measurement/latency-measurement.png" alt="Final latency measurement of 0.024 ms" />](images/SPDIF-Measurement/latency-measurement.png)
 

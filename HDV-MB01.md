@@ -22,7 +22,7 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 - 18 Gbps TMDS HDMI 2.0 device
 - Supports 16 and 24 bit audio output up to 192 kHz
 - Supports only 2 channel output via analog or S/PDIF output
-- Supports up to at least 7.1 channel HDMI audio output
+- Supports up to at 7.1 channel HDMI audio output
 
 ## Output offsets
 

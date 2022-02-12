@@ -28,6 +28,8 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 
 This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream, which results in a lower time offset between analog, S/PDIF, and HDMI audio outputs.
 
+HDMI audio output vs analog audio output offset measurements can be found on the [HDMI Audio Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Reference-Measurements) page of this wiki and are also embedded in the measurement tools of the AV Latency.com toolkit.
+
 S/PDIF vs analog output offset measurements can be found on the [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) page of this wiki and are also embedded in the S/PDIF Latency Measurement tool in the AV Latency.com toolkit.
 
 ## Consistency of Offset Between Audio Outputs

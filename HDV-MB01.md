@@ -22,11 +22,13 @@ The HDV-MB01 only supports LPCM audio formats and does not decode DTS or Dolby f
 - 18 Gbps TMDS HDMI 2.0 device
 - Supports 16 and 24 bit audio output up to 192 kHz
 - Supports only 2 channel output via analog or S/PDIF output
-- Supports up to at least 7.1 channel HDMI audio output
+- Supports up to at 7.1 channel HDMI audio output
 
 ## Output offsets
 
 This device does not immediately repeat HDMI audio, but instead processes audio and re-embeds it in the HDMI stream, which results in a lower time offset between analog, S/PDIF, and HDMI audio outputs.
+
+HDMI audio output vs analog audio output offset measurements can be found on the [HDMI Audio Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Reference-Measurements) page of this wiki and are also embedded in the measurement tools of the AV Latency.com toolkit.
 
 S/PDIF vs analog output offset measurements can be found on the [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) page of this wiki and are also embedded in the S/PDIF Latency Measurement tool in the AV Latency.com toolkit.
 

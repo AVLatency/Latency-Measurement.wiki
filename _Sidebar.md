@@ -1,4 +1,7 @@
 # AV Latency.com Toolkit
+* [HDMI Audio Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Latency)
+* [S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Latency)
+* [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency)
 * [Audio Generator and Driver Check](https://github.com/AVLatency/Latency-Measurement/wiki/Audio-Generator-and-Driver-Check)
 * [Future Features](https://github.com/AVLatency/Latency-Measurement/wiki/Future-Features-for-the-AV-Latency.com-Toolkit)
 

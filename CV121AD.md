@@ -3,8 +3,8 @@ The [CV121AD](http://www.vpfet.com/page206?product_id=24) is an ARC and S/PDIF D
 
 It can typically be purchased for approximately USD $30.
 
-[<img src="research/devices/CV121AD/CV121AD.jpg" alt="CV121AD" width=200 />](research/devices/CV121AD/CV121AD.jpg)
-[<img src="research/devices/CV121AD/CV121AD-board.jpg" alt="CV121AD board" width=200 />](research/devices/CV121AD/CV121AD-board.jpg)
+[<img src="research/devices/CV121AD/CV121AD.jpg" alt="CV121AD" width=350 />](research/devices/CV121AD/CV121AD.jpg)
+[<img src="research/devices/CV121AD/CV121AD-board.jpg" alt="CV121AD board" width=350/>](research/devices/CV121AD/CV121AD-board.jpg)
 
 # Supported Audio Formats
 

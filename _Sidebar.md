@@ -6,6 +6,7 @@
 ## Audio Devices
 * [HDV MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01)
 * [CV121AD](https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD)
+* [SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1)
 ## Reference Measurements
 * [HDMI Audio Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Reference-Measurements)
 * [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements)

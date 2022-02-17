@@ -5,8 +5,37 @@ This page describes the process used to accurately measure the time offset betwe
 
 # Measurement Results
 ## Offset Between Analog and HDMI Audio Outputs
+Measurements revealed that the number of channels or the bit depth of the audio format did not have a notable impact on the time offset between HDMI audio and analog audio output of the [HDV-MB01 HDMI audio extractor](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01).
+
 Positive value means that analog leads HDMI, negative value means HDMI leads analog.
-[TODO: measurements table]
+<table>
+<thead>
+  <tr>
+    <th>Sample Rate</th>
+    <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01">HDV-MB01</a></th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>44.1kHz</td>
+    <td>−0.1197 ms</td>
+  </tr>
+  <tr>
+    <td>48kHz</td>
+    <td>-0.1030 ms</td>
+  </tr>
+  <tr>
+    <td>96kHz</td>
+    <td>-0.0100 ms</td>
+  </tr>
+  <tr>
+    <td>192kHz</td>
+	<td>0.0181</td>
+  </tr>
+</tbody>
+</table>
+
+Detailed measurements can be found here: [HDV-MB01 analog audio vs. HDMI audio output offset measurements](research/devices/HDV-MB01/HDV-MB01_Analog-Analog_Offsets.xlsx)
 
 # Measurement Process
 

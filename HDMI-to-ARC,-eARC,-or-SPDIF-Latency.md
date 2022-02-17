@@ -1,4 +1,4 @@
-(todo: image)
+<img src="images/HDMI-to-ARC-eARC-SPDIF-Latency.png" alt="Diagram of HDMI to ARC, eARC, or S/PDIF Latency" />
 
 The HDMI to ARC, eARC, or S/PDIF Latency tool is used to measure [HDMI to ARC, eARC, or S/PDIF Latency](https://avlatency.com/terminology/#hdmi-to-arc-earc-or-s-pdif-latency) by comparing the analog audio output of an HDMI audio extractor with the analog audio output of a known ARC, eARC, or S/PDIF DAC that is connected to the device under test.
 
@@ -9,7 +9,7 @@ Details on features and how to use this tool can be found at AV Latency.com: [ht
 # Supported HDMI Audio Extractors
 * [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01)
 
-# Supported ARC, eARC, or S/PDIF DACs
+# Supported ARC, eARC, or S/PDIF Audio Devices
 * ARC and S/PDIF Optical / Coax: [CV121AD](https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD)
 * eARC: [Thenaudio SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1)
 

@@ -85,11 +85,11 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
     <td>0.128 ms</td>
   </tr>
   <tr>
-    <td>2ch-48kHz-16bit </td>
+    <td>2ch-48kHz-16bit</td>
     <td>0.118 ms</td>
   </tr>
   <tr>
-    <td>2ch-48kHz-24bit </td>
+    <td>2ch-48kHz-24bit</td>
     <td>0.117 ms</td>
   </tr>
   <tr>
@@ -111,6 +111,7 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
 </tbody>
 </table>
 
+The [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency) tool uses the 2ch-48kHz-16bit latency value of 0.118 ms because the S/PDIF audio format output by the DUT (e.g. a TV) cannot be known. 2ch-48kHz-16bit is a common format that is most likely to be output by the DUT. Because there is a very small variance in latency based on audio format, this does not significantly affect audio latency measurement results if the DUT outputs a different S/PDIF audio format.
 
 # Measurement Process
 ## Converting Optical to Electrical

@@ -8,6 +8,8 @@ The latest release can be found on the [Releases](https://github.com/AVLatency/L
 
 **[HDV-MB01 HDMI Audio Extractor Latency Consistency Test Results](research/devices/HDV-MB01/TwoDacConsistencyLogger_HDV-MB01_HDMI-Extractor.zip)** (excludes .wav recording files)
 
+_Note: These results were recorded before the audio format shuffle feature was added. It was later found that some receivers, such as the Marantz NR1711 exhibit a high audio latency variance when switching between audio formats with different number of channels._
+
 ## Example .wav Recording File
 
 <img src="images/TwoDacConsistencyLogger-Recording.png" alt="Recording produced by the TwoDacConsistencyLogger" />

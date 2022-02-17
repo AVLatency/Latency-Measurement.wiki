@@ -21,4 +21,4 @@ A form of bandwidth filtering on the digital signal is then used to determine ap
 
 [<img src="images/eARC-Measurement/latency-measurement.png" alt="Final latency measurement of 0.024 ms" />](images/eARC-Measurement/latency-measurement.png)
 
-In this recording of a [CV121AD](https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD) DAC, the eARC audio latency was measured as 0 milliseconds.
+In this recording of a [SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1) DAC, the eARC audio latency was measured as 0 milliseconds.

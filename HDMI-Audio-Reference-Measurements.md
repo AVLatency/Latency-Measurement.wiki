@@ -17,19 +17,19 @@ Positive value means that analog leads HDMI, negative value means HDMI leads ana
 </thead>
 <tbody>
   <tr>
-    <td>44.1kHz</td>
+    <td>44.1 kHz</td>
     <td>−0.1197 ms</td>
   </tr>
   <tr>
-    <td>48kHz</td>
+    <td>48 kHz</td>
     <td>-0.1030 ms</td>
   </tr>
   <tr>
-    <td>96kHz</td>
+    <td>96 kHz</td>
     <td>-0.0100 ms</td>
   </tr>
   <tr>
-    <td>192kHz</td>
+    <td>192 kHz</td>
     <td>0.0181 ms</td>
   </tr>
 </tbody>

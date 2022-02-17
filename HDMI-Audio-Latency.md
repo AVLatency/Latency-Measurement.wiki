@@ -1,4 +1,4 @@
-The HDMI Audio Latency tool is used to measure HDMI audio latency of sink devices by comparing the analog audio output of an HDMI audio extractor.
+The HDMI Audio Latency tool is used to measure HDMI [audio latency](https://avlatency.com/terminology/#audio-latency) of [sink devices](https://avlatency.com/terminology/#sink-device) by comparing the analog audio output of an HDMI audio extractor with the analog audio output of the device under test.
 
 Details on features and how to use this tool can be found at AV Latency.com: [https://avlatency.com/tools/av-latency-com-toolkit/](https://avlatency.com/tools/av-latency-com-toolkit/)
 

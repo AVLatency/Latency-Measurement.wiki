@@ -30,7 +30,7 @@ Positive value means that analog leads HDMI, negative value means HDMI leads ana
   </tr>
   <tr>
     <td>192kHz</td>
-	<td>0.0181</td>
+    <td>0.0181 ms</td>
   </tr>
 </tbody>
 </table>

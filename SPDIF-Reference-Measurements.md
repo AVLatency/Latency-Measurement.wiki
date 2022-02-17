@@ -12,7 +12,7 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
     <th>Format</th>
     <th><a href="https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01">HDV-MB01</a></th>
     <th><a href="https://www.bravotouring.com/~yano/diary/it/20190614_hdmi_arc.htm">AYSA11</a></th>
-    <th><a href="https://www.amazon.com/LiNKFOR-Coaxial-Headphone-Converter-Optical/dp/B07SR7BYD6/ref=sr_1_3?crid=1RGI0CJPEWW9S&keywords=LiNKFOR%2BUSB%2BDAC%2BAudio%2BConverter&qid=1642687649&sprefix=linkfor%2Busb%2Bdac%2Baudio%2Bconverter%2Caps%2C156&sr=8-3&th=1">LiNKFOR USB DAC</a></th>
+    <th><a href="https://www.amazon.com/LiNKFOR-Coaxial-Headphone-Converter-Optical/dp/B07SR7BYD6/ref=sr_1_3">LiNKFOR USB DAC</a></th>
   </tr>
 </thead>
 <tbody>

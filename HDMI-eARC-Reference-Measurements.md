@@ -7,7 +7,7 @@ This page describes the process used to accurately measuring this latency.
 
 [SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1): 0 ms
 
-There was no detectable difference in audio latency of the Thenaudio SHARC DAC with eARC input. In the future, I may improve on the accuracy of these measurements using a higher bandwidth oscilloscope.
+The Thenaudio SHARC DAC has no detectable audio latency when it was provided different eARC audio formats. In the future, I may improve on the accuracy of these measurements using a higher bandwidth oscilloscope.
 
 # Measurement Process
 ## Measuring the Audio Offset

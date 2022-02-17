@@ -17,7 +17,7 @@ To create an audio test pattern that is easy to identify, the output volume was 
 
 [<img src="images/eARC-Measurement/Visually-Identifiable-Test-Pattern.png" alt="100 ms test pattern that is easy to visually identify" />](images/eARC-Measurement/Visually-Identifiable-Test-Pattern.png)
 
-A form of bandwidth filtering on the digital signal is then used to determine approximately where the digital signal for these samples is. You can see that the digital signal, sampled at 3.125 MS/s as shown in "A1 ARC" in the previous image, clearly matches the analog signal. This shows that there is a very small time offset between the digital signal and analog signal.
+A form of bandwidth filtering on the digital signal is then used to determine approximately where the digital signal for these samples is. You can see that the digital signal, sampled at 12.5 MS/s as shown in "A1 eARC" in the previous image, clearly matches the analog signal. This shows that there is a very small time offset between the digital signal and analog signal.
 
 [<img src="images/eARC-Measurement/latency-measurement.png" alt="Final latency measurement of 0.024 ms" />](images/eARC-Measurement/latency-measurement.png)
 

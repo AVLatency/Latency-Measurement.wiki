@@ -14,7 +14,7 @@ Details on features and how to use this tool can be found at AV Latency.com: [ht
 * eARC: [Thenaudio SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1)
 
 # Accuracy and Research
-Measurements taken with this tool are expected to accurate to 0.5 ms or less. Details on the research performed to ensure the accuracy of this tool can be found on the following pages of this wiki:
+Measurements taken with this tool are expected to be accurate to 0.5 ms or less. Details on the research performed to ensure the accuracy of this tool can be found on the following pages of this wiki:
 * [HDMI Audio Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Reference-Measurements)
 * [HDMI ARC Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-ARC-Reference-Measurements)
 * [HDMI eARC Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-eARC-Reference-Measurements)

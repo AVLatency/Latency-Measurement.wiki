@@ -10,4 +10,4 @@ Details on features and how to use this tool can be found at AV Latency.com: [ht
 * [LiNKFOR USB DAC](https://www.amazon.com/LiNKFOR-Coaxial-Headphone-Converter-Optical/dp/B07SR7BYD6/ref=sr_1_3)
 
 # Accuracy and Research
-Measurements taken with this tool are expected to accurate to 0.5 ms or less. Details on the research performed to ensure the accuracy of this tool can be found on the [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) page of this wiki.
+Measurements taken with this tool are expected to be accurate to 0.5 ms or less. Details on the research performed to ensure the accuracy of this tool can be found on the [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) page of this wiki.

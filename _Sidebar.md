@@ -6,7 +6,7 @@
 * [Future Features](https://github.com/AVLatency/Latency-Measurement/wiki/Future-Features-for-the-AV-Latency.com-Toolkit)
 
 # Research
-## Audio Devices
+## Reference Devices
 * [HDV-MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01)
 * [CV121AD](https://github.com/AVLatency/Latency-Measurement/wiki/CV121AD)
 * [SHARC v1](https://github.com/AVLatency/Latency-Measurement/wiki/SHARCv1)

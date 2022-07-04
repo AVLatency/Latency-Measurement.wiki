@@ -41,7 +41,33 @@ Detailed measurements can be found here: [HDV-MB01 analog audio vs. HDMI audio o
 
 There are two signal types for HDMI audio, TMDS and FRL. This method describes measuring TMDS HDMI audio.
 
-In TMDS HDMI audio, audio packets are contained in data islands within the video signal's horizontal and vertical blanking regions. The bandwidth of an HDMI signal is very high, so it requires very expensive and very specialized equipment to perform bit-perfect capture of a TMDS data pair. But because only a change in signal pattern needs to be detected, it is possible to visualize a change in audio data packets using a lower bandwidth oscilloscope with a single pin of the TMDS pairs.
+In TMDS HDMI audio, audio packets are contained in data islands within the video signal's horizontal and vertical blanking regions. The bandwidth of an HDMI signal is very high, so it requires very expensive and very specialized equipment to perform bit-perfect capture of a TMDS data pair. This can be done through manipulation of the source audio and video and spectral analysis of a bandwidth limited analog representation of the HMDI signal. In short, the colour of the video lines are manipulated to result in what appears to a low bandwidth oscilloscope as high frequency with high attenuation. Conversely, the audio tone is manipulated to appear as low frequency with low attenuation. This allows us to visualize the change in audio data as a change in amplitude on the low bandwidth oscilloscope’s voltage axis.
+
+Before measuring the offset between the HDMI audio output and the analog audio output of a dual-output reference device, such as an HDMI audio extractor, it is important to first prove that this method of accurately measuring audio latency at the electrical level is possible. We start by connecting a simple 10x probe to the positive TMDS Data2 pin of the HMDI signal. Because we are depending on attenuation of higher frequencies of the analog representation of the HDMI electrical signal, it's actually helpful to have a couple of full-length HDMI cables involved. Here I'm using two 6 foot HDMI cables with a cable breakout that I made. Lots of noise gets in and the signal quality degrades, but that's actually helpful for this bandwidth limited approach. In fact, it's important that the analog electrical signal entering the oscilloscope does not have a high quality digital signal because we want a high attenuation of higher frequency signals.
+
+[<img src="images/HDMI-Audio-Measurement/oscilloscope-probe-setup.jpg" alt="Oscilloscope probe setup" />](images/HDMI-Audio-Measurement/oscilloscope-probe-setup.jpg)
+
+[<img src="images/HDMI-Audio-Measurement/HDMI-Signal.png" alt="HDMI signal" />](images/HDMI-Audio-Measurement/HDMI-Signal.png)
+
+We can see the horizontal blanking regions, and it's possible we're even looking at the data island that hosts the audio packets, but it's very hard to see from the overall view of the signal where a change in these audio packets might happen. The next step is to increase the analog frequency of this electrical signal during the video lines, which will increase the signal attenuation and decrease the visual size of the video lines on the oscilloscope's view.
+
+This might sound difficult, but it's as simple as opening Photoshop and making a full screen colour appear on the display. Then gradually change the brightness, one step at a time to find a colour that results in a high frequency TMDS signal during the video lines. For these specific signal parameters (1080p 24 Hz), I found that #545454 was best at attenuating the video lines by increasing their analog electrical frequency:
+
+[<img src="images/HDMI-Audio-Measurement/HDMI-Signal-color545454.png" alt="HDMI signal with colour #545454" />](images/HDMI-Audio-Measurement/HDMI-Signal-color545454.png)
+
+Now it's much easier to see a change in the horizontal blanking regions when zoomed out. The audio signal is prepared by by the [Audio Generator and Driver Check](https://github.com/AVLatency/Latency-Measurement/wiki/Audio-Generator-and-Driver-Check) tool, which generates a repeating 100 ms pattern that has unique sample patterns that are easy to visually identify. This tool allows us to change the volume of the audio output, which will change the audio packet data and allow us to control the resulting analog frequency. I found a volume level of 0.632 to result in very clear changes in audio packet data due to a low analog frequency that has low attenuation:
+
+[<img src="images/HDMI-Audio-Measurement/HDMI-Audio-Improved-Signal.png" alt="HDMI signal with improved analog electrical signal" />](images/HDMI-Audio-Measurement/HDMI-Audio-Improved-Signal.png)
+
+Now that our HDMI signal is easy to visually analyze, let's add on an audio recording from an AV receiver to get an accurate audio latency measurement:
+
+[<img src="images/HDMI-Audio-Measurement/Reference-HDMI-Audio-Latency-Measurement-Marantz.png" alt="HDMI audio latency measurement" />](images/HDMI-Audio-Measurement/Reference-HDMI-Audio-Latency-Measurement-Marantz.png)
+
+This measurement comes in at 5.5 ms between the time the audio data was transmitted over HDMI and when the audio is presented as sound by the AV receiver. In this test, the microphone was placed less than a centimeter from the speaker driver, so very little latency was added due to distance from the speaker. The same test could be repeated with a direct connection to the speaker output, which may result in around 0.1 ms less audio latency.
+
+## Measuring an Output Offset
+
+Now that we have demonstrated that it is possible to measure audio latency using this method, we will measure the offset between the HMDI audio output and the analog audio output of a dual-output reference device.
 
 Here is a capture of an 800x600 60 Hz HDMI signal and an analog audio signal on a 300 MHz oscilloscope. The audio pattern was generated by the [Audio Generator and Driver Check](https://github.com/AVLatency/Latency-Measurement/wiki/Audio-Generator-and-Driver-Check) tool, which generates a repeating 100 ms pattern that has unique sample patterns that are easy to visually identify. The HDMI and analog audio signals were generated by the [HDV MB01](https://github.com/AVLatency/Latency-Measurement/wiki/HDV-MB01) audio extractor. In this 27.96 ms long capture, you can see one vertical blanking region and changes in the horizontal blanking regions that align perfectly to the analog audio signal. This shows that the analog audio signal and the HDMI audio signal have a very small offset from each other.
 

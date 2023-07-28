@@ -1,5 +1,5 @@
 # Preamble
-The AV Latency.com software tools are built on the idea of using a piece of electronics hardware that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio output. After this time offset is measured, this hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device). For the HDMI to S/PDIF Latency tool, it is valuable to know the exact audio latency of a S/PDIF DAC.
+The AV Latency.com software tools are built on the idea of using a commonly available device that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio output. After this time offset is measured, this hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device). For the [HDMI Audio Passthrough Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Passthrough-Latency) mode, it is valuable to know the exact audio latency of a S/PDIF DAC.
 
 For either of these scenarios, the exact offset between an analog signal and a digital signal must be measured. This page describes the process used to accurately measure this time offset between analog and S/PDIF signals.
 
@@ -111,7 +111,7 @@ Positive value means that analog leads S/PDIF, negative value means S/PDIF leads
 </tbody>
 </table>
 
-The [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency) tool uses the 2ch-48kHz-16bit latency value of 0.118 ms because the S/PDIF audio format output by the DUT (e.g. a TV) cannot be known. 2ch-48kHz-16bit is a common format that is most likely to be output by the DUT. Because there is a very small variance in latency based on audio format, this does not significantly affect audio latency measurement results if the DUT outputs a different S/PDIF audio format.
+The [HDMI Audio Passthrough Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Passthrough-Latency) mode uses the 2ch-48kHz-16bit latency value of 0.118 ms because the S/PDIF audio format output by the DUT (e.g. a TV) cannot be known. 2ch-48kHz-16bit is a common format that is most likely to be output by the DUT. Because there is a very small variance in latency based on audio format, this does not significantly affect audio latency measurement results if the DUT outputs a different S/PDIF audio format.
 
 # Measurement Process
 ## Converting Optical to Electrical

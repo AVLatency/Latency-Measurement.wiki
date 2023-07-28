@@ -14,4 +14,4 @@ This device supports two channel LPCM audio up to 24 bit at 192 kHz.
 
 The audio latency of this device is between 0.02 and 0.13 ms, depending on the audio format.
 
-ARC or S/PDIF input to analog output latency measurements can be found on the [HDMI ARC Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-ARC-Reference-Measurements) and [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) pages of this wiki and are also embedded in the HDMI to ARC, eARC, or S/PDIF Latency measurement tool in the AV Latency.com toolkit.
+ARC or S/PDIF input to analog output latency measurements can be found on the [HDMI ARC Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-ARC-Reference-Measurements) and [S/PDIF Reference Measurements](https://github.com/AVLatency/Latency-Measurement/wiki/SPDIF-Reference-Measurements) pages of this wiki and are also embedded in the AV Latency.com Toolkit.

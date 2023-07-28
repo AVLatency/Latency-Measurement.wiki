@@ -1,7 +1,7 @@
 # Preamble
-The [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency) tool requires an ARC, eARC, or S/PDIF DAC that has a consistent [audio latency](https://avlatency.com/terminology/#audio-latency) between audio formats to use as a reference for measuring [HDMI to ARC, eARC, or S/PDIF Latency](https://avlatency.com/terminology/#hdmi-to-arc-earc-or-s-pdif-latency).
+The [HDMI Audio Passthrough Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Passthrough-Latency) mode requires an ARC, eARC, or S/PDIF DAC that has a consistent [audio latency](https://avlatency.com/terminology/#audio-latency) between audio formats to use as a reference for measuring [HDMI Audio Passthrough Latency](https://avlatency.com/terminology/#hdmi-audio-passthrough-latency).
 
-This page describes the process used to accurately measuring this latency.
+This page describes the process used to accurately measuring this latency for ARC reference DACs.
 
 # Audio Latency Measurement Results
 
@@ -299,7 +299,7 @@ This page describes the process used to accurately measuring this latency.
 </tbody>
 </table>
 
-The [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency) tool uses the 2ch-48kHz-16bit latency value of 0.123 ms because the ARC audio format output by the DUT (e.g. a TV) cannot be known. 2ch-48kHz-16bit is a common format that is most likely to be output by the DUT. Because there is a very small variance in latency based on audio format, this does not significantly affect audio latency measurement results if the DUT outputs a different ARC audio format.
+The [HDMI Audio Passthrough Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Passthrough-Latency) mode uses the 2ch-48kHz-16bit latency value of 0.123 ms because the ARC audio format output by the DUT (e.g. a TV) cannot be known. 2ch-48kHz-16bit is a common format that is most likely to be output by the DUT. Because there is a very small variance in latency based on audio format, this does not significantly affect audio latency measurement results if the DUT outputs a different ARC audio format.
 
 # Measurement Process
 ## Measuring the Audio Offset

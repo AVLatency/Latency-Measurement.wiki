@@ -1,5 +1,5 @@
 # Preamble
-The AV Latency.com software tools are built on the idea of using a piece of electronics hardware that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio output. After this time offset is measured, this hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device).
+The AV Latency.com software tools are built on the idea of using a commonly available device that has two audio outputs, an analog audio signal and a digital audio signal, that have a predictable time offset between the two types of audio output. After this time offset is measured, this hardware can be used as a point of reference for measuring the audio latency of other digital audio [sink devices](https://avlatency.com/terminology/#sink-device).
 
 This page describes the process used to accurately measure the time offset between analog and HDMI audio signals.
 

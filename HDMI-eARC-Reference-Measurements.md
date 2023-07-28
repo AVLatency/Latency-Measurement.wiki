@@ -1,7 +1,7 @@
 # Preamble
-The [HDMI to ARC, eARC, or S/PDIF Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-to-ARC,-eARC,-or-SPDIF-Latency) tool requires an ARC, eARC, or S/PDIF DAC that has a consistent [audio latency](https://avlatency.com/terminology/#audio-latency) between audio formats to use as a reference for measuring [HDMI to ARC, eARC, or S/PDIF Latency](https://avlatency.com/terminology/#hdmi-to-arc-earc-or-s-pdif-latency).
+The [HDMI Audio Passthrough Latency](https://github.com/AVLatency/Latency-Measurement/wiki/HDMI-Audio-Passthrough-Latency) mode requires an ARC, eARC, or S/PDIF DAC that has a consistent [audio latency](https://avlatency.com/terminology/#audio-latency) between audio formats to use as a reference for measuring [HDMI Audio Passthrough Latency](https://avlatency.com/terminology/#hdmi-audio-passthrough-latency).
 
-This page describes the process used to accurately measuring this latency.
+This page describes the process used to accurately measuring this latency for eARC reference DACs.
 
 # Audio Latency Measurement Results
 
